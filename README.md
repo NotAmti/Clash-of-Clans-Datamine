@@ -74,7 +74,7 @@ Each report is named `YYYY-MM-DD_<build>.md` and opens with a summary:
 
 | | Meaning |
 |---|---|
-| 🔺 / 🔻 | the number went up / down |
+| ⬆️ / ⬇️ | buff / nerf |
 | `15–35` | the same change on levels 15 through 35 |
 | (none) | the field is empty in that build |
 
